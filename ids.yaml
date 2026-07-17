@@ -1,0 +1,193 @@
+# ═══════════════════════════════════════════════════════════════
+# MGAndroid Resource IDs - Mapa completo de la app
+# Extraído del APK decompilado (resources.arsc)
+# Package: com.android.mgandroid
+# ═══════════════════════════════════════════════════════════════
+
+package: "com.android.mgandroid"
+
+# ─── Pantalla Principal (Home) ─────────────────────────────────
+home:
+  logo: "com.android.mgandroid:id/iv_logo"
+  version: "com.android.mgandroid:id/tv_version"
+  network: "com.android.mgandroid:id/iv_network"
+  time: "com.android.mgandroid:id/tv_time"
+  date: "com.android.mgandroid:id/tv_date"
+  week: "com.android.mgandroid:id/tv_week"
+  settings: "com.android.mgandroid:id/iv_setting"
+  scroll: "com.android.mgandroid:id/scrollView"
+  background: "com.android.mgandroid:id/iv_bg_avatar"
+  content: "com.android.mgandroid:id/ll_content"
+
+  # Categorías VOD
+  category_name: "com.android.mgandroid:id/vod_category_name"
+  category_avatar: "com.android.mgandroid:id/vod_category_avatar"
+  category_slide: "com.android.mgandroid:id/fr_slide"
+
+  # Columnas de categorías
+  column_1: "com.android.mgandroid:id/column_1"
+  column_2: "com.android.mgandroid:id/column_2"
+  column_3: "com.android.mgandroid:id/column_3"
+  column_4: "com.android.mgandroid:id/column_4"
+  column_5: "com.android.mgandroid:id/column_5"
+
+  # Botones laterales
+  history: "com.android.mgandroid:id/history_btn"
+  favorites: "com.android.mgandroid:id/fav_btn"
+
+  # Banner
+  banner_root: "com.android.mgandroid:id/banner_root"
+  banner_bar: "com.android.mgandroid:id/banner_bar"
+  banner_image: "com.android.mgandroid:id/iv_focus"
+
+  # Video principal
+  video: "com.android.mgandroid:id/ll_video"
+  player_root: "com.android.mgandroid:id/main_focus_root"
+
+# ─── TV en Vivo ────────────────────────────────────────────────
+live:
+  container: "com.android.mgandroid:id/rl_live"
+  main_view: "com.android.mgandroid:id/main_view"
+  focus_root: "com.android.mgandroid:id/main_focus_root"
+  slide: "com.android.mgandroid:id/rl_slide"
+
+  # Reproductor
+  player_container: "com.android.mgandroid:id/ll_live_ijk"
+  player_frame: "com.android.mgandroid:id/rl_ijk"
+  player: "com.android.mgandroid:id/ijk_player"
+
+  # Info del canal actual (overlay)
+  title: "com.android.mgandroid:id/tv_live_title"
+  speed: "com.android.mgandroid:id/tv_main_speed"
+
+# ─── Panel de Programa (canales abierto) ──────────────────────
+program:
+  view: "com.android.mgandroid:id/program_view"
+  root: "com.android.mgandroid:id/ll_program_root"
+  tips: "com.android.mgandroid:id/ll_program_tips"
+  program_root: "com.android.mgandroid:id/program_root"
+
+  # Panel izquierdo (menú lateral de categorías)
+  menu:
+    channel_container: "com.android.mgandroid:id/ll_channel"
+    live_channel: "com.android.mgandroid:id/ll_live_channel"
+    channel_root: "com.android.mgandroid:id/ll_channel_root"
+    live_root: "com.android.mgandroid:id/ll_live_root"
+    avatar_icon: "com.android.mgandroid:id/iv_avatar_icon"
+    icon: "com.android.mgandroid:id/iv_icon"
+    name: "com.android.mgandroid:id/tv_live_name"
+    logo: "com.android.mgandroid:id/iv_live_logo"
+    rectangles: "com.android.mgandroid:id/rectangles"
+
+  # Panel derecho (lista de canales)
+  channels:
+    container: "com.android.mgandroid:id/ll_live_channel_sub"
+    recycler: "com.android.mgandroid:id/recycler_channel"
+    scroll_bar: "com.android.mgandroid:id/scroll_bar"
+    row_root: "com.android.mgandroid:id/ll_root"
+    row_click: "com.android.mgandroid:id/fr_click"
+    channel_number: "com.android.mgandroid:id/tv_live_pos"
+    channel_name: "com.android.mgandroid:id/tv_live_name"
+    channel_epg: "com.android.mgandroid:id/tv_live_epg"
+    channel_fav: "com.android.mgandroid:id/iv_fav"
+    channel_playing: "com.android.mgandroid:id/animation_view"
+    channel_icon: "com.android.mgandroid:id/iv_icon"
+
+  # Búsqueda
+  search:
+    container: "com.android.mgandroid:id/rl_search"
+    icon: "com.android.mgandroid:id/iv_search"
+    input: "com.android.mgandroid:id/edit_search"
+    line: "com.android.mgandroid:id/iv_line_search"
+    hint: "com.android.mgandroid:id/tv_search"
+
+# ─── VOD (Películas / Series / Anime) ─────────────────────────
+vod:
+  category_name: "com.android.mgandroid:id/vod_category_name"
+  category_avatar: "com.android.mgandroid:id/vod_category_avatar"
+  item_name: "com.android.mgandroid:id/tv_vod_name"
+  detail_btn: "com.android.mgandroid:id/vod_detail_btn"
+  detail_director: "com.android.mgandroid:id/vod_detail_director"
+  detail_protagonist: "com.android.mgandroid:id/vod_detail_protagonist"
+  detail_summary: "com.android.mgandroid:id/vod_detail_summary"
+  detail_episode: "com.android.mgandroid:id/vod_detail_episode"
+  series: "com.android.mgandroid:id/vod_series"
+  play_btn: "com.android.mgandroid:id/vod_play_btn"
+  filter_btn: "com.android.mgandroid:id/vod_filter_btn"
+  history: "com.android.mgandroid:id/vod_history"
+  series_btn: "com.android.mgandroid:id/vod_detail_series_btn"
+  loading: "com.android.mgandroid:id/vod_loading"
+
+# ─── Ajustes ──────────────────────────────────────────────────
+settings:
+  root: "com.android.mgandroid:id/setting_root"
+  account: "com.android.mgandroid:id/setting_account"
+  adult: "com.android.mgandroid:id/setting_adult"
+  epg: "com.android.mgandroid:id/setting_epg"
+  clear_cache: "com.android.mgandroid:id/setting_clear_cache"
+  upgrade: "com.android.mgandroid:id/setting_upgrade"
+  login_out: "com.android.mgandroid:id/setting_login_out"
+  switch_btn: "com.android.mgandroid:id/setting_switch_btn"
+  parental: "com.android.mgandroid:id/setting_parental_control"
+  privacy: "com.android.mgandroid:id/setting_privacy_policy"
+
+# ─── Controles de Reproducción ─────────────────────────────────
+playback:
+  play: "com.android.mgandroid:id/btn_play"
+  forward: "com.android.mgandroid:id/btn_forward"
+  backward: "com.android.mgandroid:id/btn_backward"
+  fullscreen: "com.android.mgandroid:id/iv_fullscreen"
+  lock: "com.android.mgandroid:id/iv_lock"
+  current_time: "com.android.mgandroid:id/tv_current_time"
+  total_time: "com.android.mgandroid:id/tv_total_time"
+  progress: "com.android.mgandroid:id/channel_progress_bar"
+
+# ─── EPG (Guía de Programación) ───────────────────────────────
+epg:
+  recycler: "com.android.mgandroid:id/recycler_epg"
+  date_recycler: "com.android.mgandroid:id/recycler_date"
+  info: "com.android.mgandroid:id/tv_epg_info"
+  status: "com.android.mgandroid:id/tv_epg_status"
+  channel: "com.android.mgandroid:id/ll_epg_channel"
+  root: "com.android.mgandroid:id/ll_epg_root"
+  close: "com.android.mgandroid:id/iv_epg_close"
+  open: "com.android.mgandroid:id/iv_epg_open"
+
+# ─── Textos conocidos (para búsqueda por texto) ───────────────
+texts:
+  categories:
+    live: "VIVO"
+    series: "SERIE"
+    movies: "PELÍCULA"
+    anime: "ANIME"
+    special: "ESPECIAL"
+
+  live_menu:
+    search: "Buscar"
+    favorite: "Favorito"
+    reserved: "Reserva"
+    list: "Lista"
+    copa_mundial: "Copa Mundial"
+    mlb: "MLB PASS"
+    nba: "NBA PASS"
+    nfl: "NFL PASS"
+    ppv: "Eventos PPV"
+    full_hd: "Full HD"
+
+# ─── Keycodes Android ──────────────────────────────────────────
+keycodes:
+  home: 3
+  back: 4
+  dpad_up: 19
+  dpad_down: 20
+  dpad_left: 21
+  dpad_right: 22
+  dpad_center: 23
+  volume_up: 24
+  volume_down: 25
+  power: 26
+  enter: 66
+  menu: 82
+  media_play_pause: 85
+  media_stop: 86
+  mute: 164

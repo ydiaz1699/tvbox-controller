@@ -1,0 +1,38 @@
+version: "3.8"
+
+services:
+  tvbox-controller:
+    build: .
+    container_name: tvbox-controller
+    restart: unless-stopped
+    ports:
+      - "8550:8550"
+    environment:
+      # ─── Dispositivo ───
+      - TVBOX_IP=192.168.1.50
+      - TVBOX_ADB_PORT=5555
+      # ─── API ───
+      - API_HOST=0.0.0.0
+      - API_PORT=8550
+      # ─── Motor ───
+      - ENGINE_LEVELS=1,2,3
+      - OCR_ENABLED=true
+      - OCR_LANG=es
+      # ─── LLM (opcional) ───
+      - LLM_ENABLED=false
+      - LLM_PROVIDER=openai
+      - LLM_API_KEY=
+      - LLM_MODEL=gpt-4o-mini
+      # ─── Logging ───
+      - LOG_LEVEL=INFO
+    volumes:
+      - ./screenshots:/app/screenshots
+      - ./dumps:/app/dumps
+      - ./logs:/app/logs
+      - ./ids.yaml:/app/ids.yaml
+    networks:
+      - homelab
+
+networks:
+  homelab:
+    external: true

@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+
+# Datos generados
+screenshots/*.png
+dumps/*.xml
+logs/*.log
+crawl_output/
+channel_data/
+templates/*.png
+
+# Mantener carpetas
+!screenshots/.gitkeep
+!dumps/.gitkeep
+!logs/.gitkeep
+!templates/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Docker
+.docker/
